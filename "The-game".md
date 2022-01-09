@@ -17,37 +17,65 @@ In this part we will show our results for all the cases (0-16) that we added to 
 
 {"GameServer":{"pokemons":1,"is_logged_in":false,"moves":295,"grade":79,"game_level":0,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 
-• **Case 1**: **grade**- **moves**-
+• **Case 1**: **grade**-163 **moves**-593
 
-• **Case 2**: **grade**- **moves**-
+{"GameServer":{"pokemons":2,"is_logged_in":false,"moves":593,"grade":163,"game_level":1,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 
-• **Case 3**: **grade**- **moves**-
+• **Case 2**: **grade**-74 **moves**-297
 
-• **Case 4**: **grade**- **moves**-
+{"GameServer":{"pokemons":3,"is_logged_in":false,"moves":297,"grade":74,"game_level":2,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 
-• **Case 5**: **grade**- **moves**-
+• **Case 3**: **grade**-129 **moves**-594
 
-• **Case 6**: **grade**- **moves**-
+{"GameServer":{"pokemons":4,"is_logged_in":false,"moves":594,"grade":129,"game_level":3,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 
-• **Case 7**: **grade**- **moves**-
+• **Case 4**: **grade**-69 **moves**-296
 
-• **Case 8**: **grade**- **moves**-
+{"GameServer":{"pokemons":5,"is_logged_in":false,"moves":296,"grade":69,"game_level":4,"max_user_level":-1,"id":0,"graph":"data/A1","agents":1}}
 
-• **Case 9**: **grade**- **moves**-
+• **Case 5**: **grade**-33 **moves**-593
 
-• **Case 10**: **grade**- **moves**-
+{"GameServer":{"pokemons":6,"is_logged_in":false,"moves":593,"grade":33,"game_level":5,"max_user_level":-1,"id":0,"graph":"data/A1","agents":1}}
 
-• **Case 11**: **grade**- **moves**-
+• **Case 6**: **grade**-40 **moves**-294
 
-• **Case 12**: **grade**- **moves**-
+{"GameServer":{"pokemons":1,"is_logged_in":false,"moves":294,"grade":40,"game_level":6,"max_user_level":-1,"id":0,"graph":"data/A1","agents":1}}
 
-• **Case 13**: **grade**- **moves**-
+• **Case 7**: **grade**-119 **moves**-590
 
-• **Case 14**: **grade**- **moves**-
+{"GameServer":{"pokemons":2,"is_logged_in":false,"moves":590,"grade":119,"game_level":7,"max_user_level":-1,"id":0,"graph":"data/A1","agents":1}}
 
-• **Case 15**: **grade**- **moves**-
+• **Case 8**: **grade**-27 **moves**-292
 
-• **Case 16**: **grade**- **moves**-
+{"GameServer":{"pokemons":3,"is_logged_in":false,"moves":292,"grade":27,"game_level":8,"max_user_level":-1,"id":0,"graph":"data/A2","agents":1}}
+
+• **Case 9**: **grade**-58 **moves**-584
+
+{"GameServer":{"pokemons":4,"is_logged_in":false,"moves":584,"grade":58,"game_level":9,"max_user_level":-1,"id":0,"graph":"data/A2","agents":1}}
+
+• **Case 10**: **grade**-17 **moves**-293
+
+{"GameServer":{"pokemons":5,"is_logged_in":false,"moves":293,"grade":17,"game_level":10,"max_user_level":-1,"id":0,"graph":"data/A2","agents":1}}
+
+• **Case 11**: **grade**-20 **moves**-564
+
+{"GameServer":{"pokemons":6,"is_logged_in":false,"moves":564,"grade":20,"game_level":11,"max_user_level":-1,"id":0,"graph":"data/A2","agents":3}}
+
+• **Case 12**: **grade**-13 **moves**-288
+
+{"GameServer":{"pokemons":1,"is_logged_in":false,"moves":288,"grade":13,"game_level":12,"max_user_level":-1,"id":0,"graph":"data/A3","agents":1}}
+
+• **Case 13**: **grade**-74 **moves**-565
+
+{"GameServer":{"pokemons":2,"is_logged_in":false,"moves":565,"grade":74,"game_level":13,"max_user_level":-1,"id":0,"graph":"data/A3","agents":2}}
+
+• **Case 14**: **grade**-27 **moves**-270
+
+{"GameServer":{"pokemons":3,"is_logged_in":false,"moves":270,"grade":27,"game_level":14,"max_user_level":-1,"id":0,"graph":"data/A3","agents":3}}
+
+• **Case 15**: **grade**-54 **moves**-578
+
+{"GameServer":{"pokemons":4,"is_logged_in":false,"moves":578,"grade":54,"game_level":15,"max_user_level":-1,"id":0,"graph":"data/A3","agents":1}}
 
 **"How to run"**:
 
