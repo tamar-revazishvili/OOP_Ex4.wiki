@@ -54,4 +54,6 @@ Running the game is simple first you enter to the CMD from the folder and then e
 
 
 **Short Clip**
+
 ![](https://github.com/tamar-revazishvili/OOP_Ex4/blob/main/Ex4/client_python/runGIF.gif)
+
