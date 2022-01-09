@@ -24,6 +24,7 @@ The functions are:
 
 **remove_node**- removes a node to the graph.
 
+
 The second class that we used is **GraphAlgo.py**. which include all the algorithms that will help us to build the game properly.
 
 The functions are:
