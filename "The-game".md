@@ -1,6 +1,6 @@
 In this part we will explain about the design of our game, the results and how to run it.
 
-**The design**
+**The design**:
 
 To design the game like adding buttons that we asked to do and the color of the Pokémon's by their type and the agents that move on the graph to catch the Pokémon we used Pygame.
 All our design is in student_code.py.
@@ -9,7 +9,7 @@ To make all our added png shown on the game we used the blit function.
 We used the given function time_to_end to show the time left for the game to end.
 The buttons we asked to do the Exit and the Pause button will be on the top left of our screen.
 
-**The results**
+**The results**:
 
 In this part we will show our results for all the cases (0-16) that we added to the form.
 • **Case 0**: **grade**- **moves**-
@@ -46,14 +46,14 @@ In this part we will show our results for all the cases (0-16) that we added to 
 
 • **Case 16**: **grade**- **moves**-
 
-**"How to run"**
+**"How to run"**:
 
 Running the game is simple first you enter to the CMD from the folder and then enter  <java -jar Ex4_Server_v0.0.jar 0>  the number in the end represent the case you want to play(the picture below shows the folder you need to open the CMD from).
 
 ![](https://github.com/tamar-revazishvili/OOP_Ex4/blob/main/Ex4/client_python/explain.png)
 
 
-**Short Clip**
+**Short Clip**:
 
 ![](https://github.com/tamar-revazishvili/OOP_Ex4/blob/main/Ex4/client_python/runGIF.gif)
 
