@@ -51,3 +51,7 @@ In this part we will show our results for all the cases (0-16) that we added to 
 Running the game is simple first you enter to the CMD from the folder and then enter  <java -jar Ex4_Server_v0.0.jar 0>  the number in the end represent the case you want to play(the picture below shows the folder you need to open the CMD from).
 
 ![](https://github.com/tamar-revazishvili/OOP_Ex4/blob/main/Ex4/client_python/explain.png)
+
+
+**Short Clip**
+![](https://github.com/tamar-revazishvili/OOP_Ex4/blob/main/Ex4/client_python/runGIF.gif)
