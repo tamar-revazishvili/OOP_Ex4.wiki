@@ -12,8 +12,8 @@ The buttons we asked to do the Exit and the Pause button will be on the top left
 **The results**:
 
 In this part we will show our results for all the cases (0-16) that we added to the form.
-• **Case 0**: **grade**- **moves**-
-
+• **Case 0**: **grade**-79 **moves**-295
+{"GameServer":{"pokemons":1,"is_logged_in":false,"moves":295,"grade":79,"game_level":0,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 • **Case 1**: **grade**- **moves**-
 
 • **Case 2**: **grade**- **moves**-
